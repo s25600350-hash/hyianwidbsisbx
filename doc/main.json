@@ -1,0 +1,49 @@
+{
+  "name": "mik",
+  "subtitle": "",
+  "description": "Welcome to my source! Here you'll find all of my apps.",
+  "iconURL": "https://i.imgur.com/pqIZoZo.jpeg",
+  "website": "https://altstudio.app",
+  "patreonURL": "https://patreon.com/altstudio",
+  "tintColor": "#6156e2",
+  "featuredApps": [
+    "com.straight-tamago.misakaRS"
+  ],
+  "apps": [
+    {
+      "name": "misaka",
+      "bundleIdentifier": "com.straight-tamago.misakaRS",
+      "marketplaceID": "",
+      "developerName": "Example Developer",
+      "subtitle": "An awesome app.",
+      "localizedDescription": "This is an awesome app only available on AltStore.",
+      "iconURL": "https://i.imgur.com/Y9tYgEb.png",
+      "tintColor": "#e11de1",
+      "category": "other",
+      "screenshots": [],
+      "versions": [
+        {
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+          "size": 30700000,
+          "version": "8.2.4 Beta",
+          "buildVersion": null,
+          "date": "2025-10-18T20:16:00+02:00",
+          "localizedDescription": null,
+          "minOSVersion": null
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "...",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "",
+          "NSLocationWhenInUseUsageDescription": "",
+          "NSAppleMusicUsageDescription": "",
+          "NSLocalNetworkUsageDescription": "..."
+        }
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
